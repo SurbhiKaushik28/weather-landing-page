@@ -1,0 +1,275 @@
+body{
+            height: 5000px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .columns{
+            display: grid;
+            grid-template-columns: 1fr 4fr 3fr;
+            height: 800px;
+            
+            
+        }
+        .part-one{
+            background-color: white;
+            color: black;
+            
+            
+            
+        }
+        .part-two{
+            margin-top: 12px;
+            background-color: #e5f0ff;
+            border-radius: 12px;
+            
+        }
+        .part-three{
+            background-color: white;
+           
+        }
+        .weather{
+            font-weight: bolder;
+            font-size: 25px;
+            padding-right: 40px;
+        }
+        .weather-icon{
+            width: 60px;
+    
+        }
+        .logo{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            padding-top: 20px;
+            padding-left: 25px;
+            margin-bottom: 50px;
+            
+        }
+        .property{
+            margin-bottom: 20px;
+            margin-left: 30px;
+            cursor: pointer;
+            color: gray;
+            padding: 10px 10px 10px 10px;
+            width: 130px;
+            border: none;
+            border-radius: 8px;
+        }
+        .property:hover{
+            font-weight: bold;
+            color: rgb(49, 48, 48);
+            background: #e5f0ff;
+
+            
+        }
+        .icon{
+            width: 15px;
+            
+        }
+        .features{
+            display: grid;
+            grid-template-columns: 40px 1fr;
+            align-items: center;
+            
+        }
+        .option-icon{
+            width: 20px;
+        }
+        .intro{
+            display: grid;
+            grid-template-columns: 1fr 20px;
+            align-items: center;
+            margin-right: 10px;
+            margin-left: 10px;
+            margin-top: 16px;
+            margin-bottom: 8px;
+        }
+        .para{
+            font-weight: bold;
+        }
+        .row1{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .block{
+            background-color: white;
+            height: 130px;
+            margin-left: 10px;
+            margin-right: 8px;
+            border: none;
+            border-radius: 8px;
+            box-shadow: 0.4px  0.01px grey;
+        }
+        
+        .block-text{
+            color: rgb(132, 139, 148);
+            margin-left: 12px;
+            font-size: 10px;
+            font-weight: bold;
+            margin-top: 12px;
+            margin-bottom: 16px;
+            
+        }
+        .block-image{
+            width: 20px;
+        }
+        .block-property{
+            display: grid;
+            grid-template-columns: 20px 1fr;
+            align-items: center;
+            margin-bottom: 12px;
+            margin-left: 8px;
+            gap: 5px;
+    
+        }
+        .block-property p{
+            margin-top: 0px;
+            margin-bottom: 0px;
+        }
+        .notification-bell{
+            width: 15px;
+           
+        }
+        .profile-name{
+            display: grid;
+            grid-template-columns:1fr 130px 10px;
+            align-items: center;
+            margin-left: 30px;
+            margin-top: 30px;
+            margin-right: 20px;
+        }
+        .profile-picture{
+            width: 20px;
+        }
+        .name{
+            font-weight: bold;
+
+        }
+        .speed{
+            font-size: 25px;
+            font-weight: bold;
+            margin-left: 20px;
+        }
+        .average , .wsw{
+            color:rgb(132, 139, 148);
+            font-size: 10px;
+            font-weight: bold;
+            margin: 0px;
+            margin-left: 12px;
+            margin-bottom: 10px;
+        }
+        .location-grid{
+            display: grid;
+            grid-template-columns: 540px 1fr;
+            margin-left: 20px;
+            margin-top: 20px;
+        }
+        .location{
+            font-weight: bold;
+            margin: 0px;
+
+        }
+        .date{
+            color:rgb(132, 139, 148) ;
+            font-size: 10px;
+        }
+        .UV-data{
+            font-weight: bold;
+            font-size: 40px;
+            margin-left: 150px;
+            margin-top: 40px;
+            margin-bottom:20px;
+        }
+        .sun-icon-top{
+            width: 60px;
+        }
+        .temperature-grid{
+            display: grid;
+            width: 150px;
+            grid-template-columns: 60px 1fr;
+            
+        }
+        .temp-data{
+            font-weight: bold;
+            font-size: 30px;
+            margin: 0px;
+        }
+        .sunny{
+            margin: 0px;
+            color: rgb(132, 139, 148);
+        }
+        .day{
+            font-weight: bold;
+            margin: 0px;
+            padding-left: 40px;
+            padding-bottom: 12px;
+            font-size: 25px;
+        }
+        .temperature-grid-info{
+            margin-left: 250px;
+        }
+        .vector-images{
+            width: 60px;
+        }
+        .para1{
+            margin: 0px;
+        }
+        .current-grid{
+            display: grid;
+            grid-template-columns: 80px 80px 80px;
+            margin-top: 40px;
+            margin-left: 200px;
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+        .week{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .today1{
+            font-weight: bold;
+            font-size: large;
+        }
+        .week-days{
+            color: rgb(132, 139, 148);
+        }
+        .subblock{
+            border-style: solid;
+            width: 50px;
+            border-radius: 6px;
+            border-color: rgb(132, 139, 148);
+            height: 100px;
+            display: grid;
+            grid-template-rows: 1fr 1fr 1fr;
+            margin-top: 12px;
+            border-width: 1px;
+            gap: 4px;
+        }
+        .time{
+            font-size: 12px;
+            color: rgb(132, 139, 148);
+            margin-left: 9px;
+            margin-top: 4px;
+            margin-bottom: 0px;
+        }
+        .temp-display{
+             font-size: 12px;
+            color: rgb(132, 139, 148);
+            margin-left: 14px;
+           
+        }
+        .sun-icon{
+            width: 35px;
+            margin-left: 4px;
+            margin-top: 0px;
+            margin-bottom: 3px;
+        }
+        .weekday-grid{
+            margin-left: 18px;
+        }
+        .subblock-grid{
+            display: grid;
+            grid-template-columns:1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr  ;
+        }
